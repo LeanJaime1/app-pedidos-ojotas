@@ -43,7 +43,7 @@ export function OrdersView({ orders, onSelectOrder }) {
       </div>
 
       {/* Filtros por estado */}
-      <div className="flex items-center gap-2 overflow-x-auto pb-1 -mx-4 px-4 md:mx-0 md:px-0">
+      <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 -mx-4 px-4 md:mx-0 md:px-0">
         <button
           onClick={() => setStatusFilter("todos")}
           className={`px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap border transition-colors cursor-pointer ${

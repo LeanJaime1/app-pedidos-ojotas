@@ -7,3 +7,22 @@
   --color-brand-gold: #ffc107;
   --color-brand-amber: #f58200;
 }
+
+/* Ocultar scrollbar manteniendo el desplazamiento con el dedo */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Evitar zoom automático en iOS al enfocar campos */
+@media (max-width: 767px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
